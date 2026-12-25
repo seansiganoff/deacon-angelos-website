@@ -69,6 +69,16 @@ const GoogleReviews = ({close}) => {
             </div>
             <div className='carousel-card'>
               <div className='carousel-image-container'>
+                <div className="video-wrapper">
+                  <h3 >Costumer Testimonial</h3><br />
+                  <video controls muted poster={require("../../images/Screenshot-dec-2026.png")}>
+                  <source className="video" src={require("../../videos/dec-2026.mp4")} type="video/mp4" />
+                  </video>
+                </div>
+              </div>  
+            </div>
+            <div className='carousel-card'>
+              <div className='carousel-image-container'>
                 <div className='google-reviews-text'>
                   <img style={{width: '60px'}} src={require('../../images/google-reviews-costumers-img-1.png')} alt='costumers 1' />
                   <h4>London Williams</h4>
