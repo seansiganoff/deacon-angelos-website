@@ -8,9 +8,11 @@ const Footer = () => {
             <div className="footer-overlay" id="contact-us">
                 <div className="contact-us">
                    <h3 className='theme-color'>CONTACT US</h3>
-                     <a href="tel:972-799-6031">CALL: 972-799-6031</a><br /><br />
-                     <a href="sms:972-799-6031">TEXT: 972-799-6031</a><br /><br />
-                     <a href="mailto:adjustableauto@gmail.com">EMAIL: adjustableauto@gmail.com</a>
+                     <div style={{marginBottom: '20px'}}><a href="tel:972-799-6031">CALL: 972-799-6031</a></div>
+                     <div style={{marginBottom: '20px'}}><a href="sms:972-799-6031">TEXT: 972-799-6031</a></div>
+                     <div style={{marginBottom: '20px'}}><a href="mailto:adjustableauto@gmail.com">EMAIL: adjustableauto@gmail.com</a></div>
+                     
+                     
                    </div>
                 <div className="contact-us">
                     <h3 className='theme-color'>HOURS</h3>
