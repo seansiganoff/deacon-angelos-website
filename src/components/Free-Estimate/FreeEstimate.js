@@ -9,9 +9,9 @@ const FreeEstimate = () => {
             
             <h4>To setup a free estimate, please call or text. It only takes a few minutes!</h4><br /><br />
             
-            <a href="tel:972-799-6031"><img className="my-icons" src={require("../../images/phone-icon.png")} alt='Phone icon'/></a>
+            <a href="tel:972-799-6031">972-799-6031</a>
 
-            <a href="sms:972-799-6031"><img className="my-icons" src={require("../../images/text-icon.png")} alt='SMS message icon'/></a>
+            <a href="sms:972-799-6031">972-799-6031</a>
             
             
               
